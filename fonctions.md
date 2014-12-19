@@ -15,6 +15,8 @@
 
 ## Liste des incidents
 - liste de tous les incidents (V-00.00.01)
+- pagination
+- export
 
 ## Gestion des incidents
 - Créer un incident (V-00.00.01)
