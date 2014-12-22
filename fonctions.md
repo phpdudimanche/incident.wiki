@@ -3,7 +3,7 @@
 ## Statuts de l'incident
 - sévérité : bloquant,majeur... (V-00.00.01)
 - urgence : immédiat,urgent... (V-00.00.01)
-- statut : nouveau,validé...
+- statut : nouveau,validé... (V-00.00.02)
 
 ## Champs de l'incident
 - titre/résumé : conformément à l'ISTQB (V-00.00.01)
@@ -11,7 +11,7 @@
 
 ## Recherche d'incident
 - recherche par identifiant (V-00.00.01)
-- recherche avancée : filtres et tri successifs
+- recherche avancée : filtres et tri successifs (V-00.00.02)
 
 ## Liste des incidents
 - liste de tous les incidents (V-00.00.01)
@@ -28,3 +28,4 @@
 - Gérable par .htaccess .htpasswd (V-00.00.01)
  - Isolement des simples pages de visualisation pour le htaccess
 - Gérable par n'importe quel script de gestion des droits : une méthode=un niveau de droit (V-00.00.01)
+- inclusion de oauth dans le vendor de composer pour les accès par REST
