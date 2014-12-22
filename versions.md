@@ -6,4 +6,5 @@ Pour assurer la maintenance, les éléments suivants sont prévus:
 - dossier "tests-unitaire" avec phpunit
 - dossier "tests-ihm" avec phpunit et selenium
 - dossier "doc" avec phpdocumentor
+
 De plus, un mode debug activable en config présente les tableaux de données
