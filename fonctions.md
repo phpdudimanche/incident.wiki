@@ -12,11 +12,12 @@
 ## Recherche d'incident
 - recherche par identifiant (V-00.00.01)
 - recherche avancée : filtres et tri successifs (V-00.00.02)
+- recherches personnalisées sauvegardées : fichier de paramétrage (V.01.01.00)
 
 ## Liste des incidents
 - liste de tous les incidents (V-00.00.01)
 - pagination (V-01.00.01)
-- export
+- export excel (V.01.01.00)
 
 ## Gestion des incidents
 - Créer un incident (V-00.00.01)
